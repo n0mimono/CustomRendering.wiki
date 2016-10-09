@@ -1,6 +1,6 @@
 # Atelier
 
-## Unity-chan with Raymarch
+## Unity-chan with fractal magic
 
 <img src="https://github.com/n0mimono/CustomRendering/raw/master-ss/screenshots/screenshot1008_1.jpg" width="640">
 
