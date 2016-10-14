@@ -11,3 +11,9 @@
 <img src="https://github.com/n0mimono/CustomRendering/raw/master-ss/screenshots/screenshot1009_3.jpg" width="640">
 
 <img src="https://github.com/n0mimono/CustomRendering/raw/master-ss/screenshots/screenshot1009_4.jpg" width="640">
+
+## Unity-chan with magic objects
+
+<img src="https://github.com/n0mimono/CustomRendering/raw/master-ss/screenshots/screenshot1014_1.jpg" width="640">
+
+<img src="https://github.com/n0mimono/CustomRendering/raw/master-ss/screenshots/screenshot1014_2.jpg" width="640">
